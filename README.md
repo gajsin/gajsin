@@ -6,9 +6,9 @@
 
 ## Избранные проекты
 
-- **[ZERNA](https://gajsin.tech/project/knowledge-base)** — Telegram-бот для сети кофеен. Находит ответ в регламентах и показывает сотруднику нужную страницу PDF.
+- **[Porta Proxy](https://gajsin.tech/project/porta-proxy)** — приложение для Windows. Вы выбираете, какие программы и сайты подключаются через прокси, а какие — напрямую.
 - **[MotoPartsBot](https://gajsin.tech/project/motopartsbot)** — по запросу из Telegram или Avito проверяет наличие мотозапчасти в трёх источниках и передаёт заказ в МойСклад.
-- **[Dicta](https://gajsin.tech/project/dicta)** — голосовой ввод для Windows. По клавише F9 можно надиктовать текст прямо в активное окно.
+- **[Carro](https://gajsin.tech/project/carro)** — распознаёт мотозапчасти по фото, сверяет их с каталогом и выгружает проверенные карточки товаров в Excel для маркетплейсов.
 - **[IZNAN](https://gajsin.tech/project/iznan)** — строит карту зависимостей проекта из ZIP прямо в браузере. По каждой подтверждённой связи можно перейти к строке кода.
 
 [Все проекты](https://gajsin.tech/projects)
